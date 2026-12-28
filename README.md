@@ -126,4 +126,12 @@ Send a voice note, and it lands in Supabase → `sync_brain.py` pulls it into
 - Your `.env` holds your keys — it's git-ignored, never share or commit it.
 - Blur your keys if you screen-record.
 
+## More free AI bits
+From my business, Essetech. No sign-up.
+- [AI agent instructions template](https://www.essetech.com.au/kits/free/ai-agent-instructions-template/): a job description you can paste into Claude or ChatGPT.
+- [Claude Code SEO skills, compared](https://www.essetech.com.au/kits/free/claude-code-seo-skills/): the free ones, and what to check before you install one.
+- [Claude with Final Cut Pro](https://www.essetech.com.au/kits/free/claude-final-cut-pro/): three ways to get a rough cut.
+
+---
+
 Enjoy your second brain. 🧠
